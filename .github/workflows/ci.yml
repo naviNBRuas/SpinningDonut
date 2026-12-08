@@ -20,6 +20,9 @@ jobs:
       - name: Verify
         run: make verify
 
+      - name: Run smoke test
+        run: make smoke-test
+
       - name: Upload packaged artifacts
         uses: actions/upload-artifact@v4
         with:
